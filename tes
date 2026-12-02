@@ -1,0 +1,35 @@
+
+<ul class="menu">
+    <li class="menu__item">
+        <button class="menu__button">View</button>
+    </li>
+    <li class="menu__item">
+        <button class="menu__button">Edit</button>
+    </li>
+    <li class="menu__item">
+        <button class="menu__button menu__button--danger">Delete</button>
+    </li>
+</ul>
+
+<div class="video-player video-player--playing"></div>
+    <video class="video-player__video"></video>
+    <div class="video-player__controls">
+        <button class="video-player__control">start</button>
+        <button class="video-player__control">Pause</button>
+    </div>
+
+    <input class="video-player__duration" type="range"/>
+</div>
+
+<article class="product product--featured">
+    <header class="product__header">
+        <h3 class="product__name">White T-shirt</h3>
+    </header>
+    <img class="product__image" />
+    <span class="product__price">$20</span>
+    <footer class="product__footer">
+        <button class="product__call-to-action">
+            Buy
+        </button>
+    </footer>
+</article>
