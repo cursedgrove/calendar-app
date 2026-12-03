@@ -34,14 +34,14 @@
         gap: 0;
         padding: 0.5rem;
     }
-}
 
-.nav__date-info {
-    flex-direction: row;
-    justify-content: flex-start;
-    gap: 1rem;
-}
+    .nav__date-info {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 1rem;
+    }
 
-.nav__controls {
-    gap: 0.5rem;
+    .nav__controls {
+        gap: 0.5rem;
+    }
 }

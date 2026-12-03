@@ -1,6 +1,11 @@
 @import "./button.css";
+@import "./event-list.css";
+@import "./event.css";
 @import "./nav.css";
+@import "./month-calendar.css";
+@import "./select.css";
 @import "./sidebar.css";
+@import "./week-calendar.css";
 @import "./responsive.css";
 
 * {
@@ -17,27 +22,38 @@ body {
 }
 
 :root {
+    --font-size-xs: 0.75rem;
     --font-size-sm: 0.875rem;
+    --font-size-md: 1rem;
     --font-size-lg: 1.125rem;
 
+    --line-height-xs: 1rem;
     --line-height-sm: 1.25rem;
+    --line-height-md: 1.5rem;
     --line-height-lg: 1.75rem;
 
     --border-radius-md: 0.25rem;
 
     --duration-sm: 100ms;
 
+    --color-blue-500: #3b82f6;
+    --color-blue-600: #2563eb;
+
     --color-gray-100: #f3f4f6;
     --color-gray-300: #d1d5db;
+    --color-gray-500: #6b7280;
 
     --color-white: #ffffff;
 
+    --color-text-light: #f9fafb;
     --color-text-dark: #030712;
+
+    --box-shadow-md: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
 }
 
 .app {
     display: grid;
-    grid-template-columns: auto 1fr;
+    grid-template-columns: 1fr;
     height: 100vh;
 }
 
@@ -49,4 +65,11 @@ body {
 
 .calendar {
     height: 100%;
+}
+
+@media (min-width: 768px) {
+    .app {
+        display: grid;
+        grid-template-columns: auto 1fr;
+    }
 }
