@@ -1,0 +1,47 @@
+.week-calendar {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.week-calendar__day-of-week-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    padding: 0.5rem 0.5rem 0 4.5rem;
+}
+
+.week-calendar__day-of-week {
+    display: flex;
+    justify-content: center;
+}
+
+.week-calendar__day-of-week-button {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid transparent;
+    padding: 0.125rem 0.5rem;
+    border-radius: var(--border-radius-md);
+    background-color: transparent;
+    cursor: pointer;
+    transition: background-color var(--duration-sm) ease-out;
+}
+
+.week-calendar__day-of-week-button:hover {
+    background-color: var(--color-gray-100);
+}
+
+.week-calendar__day-of-week {
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-sm);
+    color: var(--color-gray-500);
+}
+
+.week-calendar__day-of-week-number {
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-md);
+    line-height: var(--line-height-md);
+    color: var(--color-text-dark);
+}
